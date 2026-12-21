@@ -25,3 +25,19 @@ console.log("Even numbers from 1 to 20: ");
 for (let numero = 2; numero <= 20; numero = numero + 2){
     console.log(numero);
 }
+console.log("========================");
+// Names
+let name = "Xabi";
+cadea = "";
+for (let i = 1; i <=5; i++){
+    console.log(name);
+}
+// name 5 times in a single line
+cadea = "";
+let n = 1;
+while (n <=5){
+    cadea = cadea + " Xabi";
+    n++;
+}
+console.log("Name in a single line: ")
+console.log(cadea);
